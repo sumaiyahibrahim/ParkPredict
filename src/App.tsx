@@ -4960,21 +4960,6 @@ function AuthPage({
           {!role && (
             <div className="auth-project-identity">
               <h2>AI-Powered Hybrid Parking Prediction System</h2>
-              <span className="auth-team-label">TEAM MEMBERS</span>
-              <ul className="auth-team-members" aria-label="Project team members">
-                <li>
-                  <strong>Sumaiyah A</strong>
-                  <b>23TH0301</b>
-                </li>
-                <li>
-                  <strong>Parkavi P</strong>
-                  <b>23TH0267</b>
-                </li>
-                <li>
-                  <strong>Ashvitha V</strong>
-                  <b>23TH0208</b>
-                </li>
-              </ul>
             </div>
           )}
           <h1>Sign in to continue</h1>
